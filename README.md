@@ -204,6 +204,7 @@ Contribuições são bem-vindas! Sinta-se à vontade para:
 ## 👥 Autor
 
 **Mateus Leandro Silva**
+
 **Projeto Autoral** desenvolvido como estudo de caso para demonstrar a aplicação de Python na gestão de projetos industriais.
 
 **Importante:** Este é um projeto autoral criado para fins educacionais. A MetalWorks Engenharia Industrial Ltda. é uma empresa fictícia utilizada como cenário de aplicação prática do sistema de geração de diagramas de Gantt.
